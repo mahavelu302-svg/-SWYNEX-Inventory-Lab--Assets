@@ -1,2 +1,17 @@
-# -SWYNEX-Inventory-Lab--Assets
-Inventory and Asset Tracking Lab Project with Security Analysis and Data Validation.
+# Inventory and Asset Tracking
+
+## Project Overview
+This project focuses on inventory management, asset tracking, security analysis, and data validation.
+
+## Objectives
+- Track inventory records.
+- Analyze security-related information.
+- Validate data accuracy.
+- Maintain organized lab records.
+
+## Project Type
+Cyber Security Internship Project
+
+## Tools
+- GitHub
+- Google Sheets
